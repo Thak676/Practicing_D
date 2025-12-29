@@ -1,0 +1,16 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/04
+04.so
+04.dylib
+04.dll
+04.a
+04.lib
+04-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst
